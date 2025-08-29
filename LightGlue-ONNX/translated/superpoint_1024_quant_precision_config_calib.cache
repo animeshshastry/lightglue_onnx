@@ -1,0 +1,25 @@
+TRT-8600-EntropyCalibration2
+image: 3c010204
+/relu/Relu_output_0: 3ff905b0
+/relu_1/Relu_output_0: 3f007b73
+/pool/MaxPool_output_0: 3ef93467
+/relu_2/Relu_output_0: 3ec5c8e6
+/relu_3/Relu_output_0: 3f007b73
+/pool_1/MaxPool_output_0: 3f007b73
+/relu_4/Relu_output_0: 3ec7f076
+/relu_5/Relu_output_0: 3f007b73
+/pool_2/MaxPool_output_0: 3e97f7d9
+/relu_6/Relu_output_0: 3ede658a
+/relu_7/Relu_output_0: 3f38355e
+/relu_8/Relu_output_0: 3d4846ea
+/relu_9/Relu_output_0: 3e9d09b9
+/convDa/Conv_output_0: 3e9d09b9
+/convPa/Conv_output_0: 3d4846ea
+/conv4b/Conv_output_0: 3f38355e
+/conv4a/Conv_output_0: 3ede658a
+/conv3b/Conv_output_0: 3f007b73
+/conv3a/Conv_output_0: 3ec7f076
+/conv2b/Conv_output_0: 3f007b73
+/conv2a/Conv_output_0: 3ec5c8e6
+/conv1b/Conv_output_0: 3f007b73
+/conv1a/Conv_output_0: 3ff905b0

@@ -1,0 +1,26 @@
+# 3rdparty
+third_party
+
+# build
+build/
+include/Config.h
+
+# .vscode
+.vscode/
+
+# data
+data/
+
+# dynamic library/static library
+*.lib
+*.a
+*.dll
+*.so
+*.exp
+*.pdb
+
+# model
+*.pth
+*.onnx
+
+
